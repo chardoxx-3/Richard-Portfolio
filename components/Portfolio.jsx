@@ -29,15 +29,13 @@ const SKILLS = [
 
 const WHAT_I_CAN_DO = [
   {
-    group: "IT, Web Development & QA",
+    group: "Web Development",
     description:
-      "Building and testing functional digital systems, from database-driven web applications to RFID and QR-based solutions, with a focus on reliability, usability, and practical problem-solving.",
+      "Building functional web applications and digital systems with clean code, database integration, and practical problem-solving across the full stack.",
     visual: "qa",
     size: "large",
     items: [
       "Web Development",
-      "System Testing",
-      "Bug Identification",
       "System Analysis",
       "Database Management",
       "MySQL",
@@ -50,18 +48,20 @@ const WHAT_I_CAN_DO = [
     ],
   },
   {
-    group: "VA & Digital Operations",
-    description: "Supporting teams with organized data, documentation, research, and digital workflows while helping keep day-to-day operations accurate and efficient.",
+    group: "Web Design",
+    description:
+      "Designing clean, user-centered web interfaces with a focus on visual hierarchy, responsive layouts, and intuitive user experiences across devices.",
     visual: "va",
     items: [
-      "Data Entry",
-      "Data Validation",
-      "Document Management",
-      "Online Research",
-      "Administrative Support",
-      "Google Workspace",
-      "Social Media Management",
-      "Content Optimization",
+      "UI Design",
+      "UX Design",
+      "Wireframing",
+      "Prototyping",
+      "Responsive Design",
+      "Visual Design",
+      "Figma",
+      "HTML",
+      "CSS",
     ],
   },
 ];
@@ -103,7 +103,7 @@ const CARD_SCATTER = [
 
 const CURRENTLY = [
   { icon: Code2, label: "Building", detail: "Web & digital projects" },
-  { icon: FlaskConical, label: "Exploring", detail: "Software testing & QA" },
+  { icon: FlaskConical, label: "Exploring", detail: "Web design & UI" },
   { icon: Rocket, label: "Learning", detail: "Full-stack development" },
 ];
 
@@ -570,7 +570,7 @@ export default function Portfolio() {
               <div className="section-label">My Capabilities</div>
               <TypewriterTitle text="What I Can Do" />
               <div className="what-i-can-do-desc">
-                I combine technical, problem-solving, and digital skills to build reliable systems, test systems, manage data, and support efficient digital workflows.
+                I design user-centered web interfaces with clean layouts, responsive design, and intuitive experiences that blend visual appeal with practical functionality.
               </div>
               <div className="tech-stack">
                 <div className="tech-stack-column">
@@ -664,7 +664,7 @@ export default function Portfolio() {
 
                   <div className="bento-visual">
                     {index === 0 && (
-                      <img src="/images/gif/coding.gif" alt="Web Development & QA" className="bento-gif" draggable={false} />
+                      <img src="/images/gif/coding.gif" alt="Web Design & Development" className="bento-gif" draggable={false} />
                     )}
                     {index === 1 && (
                       <img src="/images/gif/assistant.gif" alt="Virtual Assistance" className="bento-gif" draggable={false} />
@@ -722,7 +722,7 @@ export default function Portfolio() {
                 </div>
                 <div className="about-description">
                   <p>
-                    I’m a BSIT graduate focused on software testing, web development, and digital systems. I enjoy turning ideas and real-world problems into practical digital solutions, particularly through web applications, databases, and system testing. Throughout my studies, I gained hands-on experience building database-driven systems and working with technologies such as RFID and QR-based solutions. My work was recognized through awards including Dean’s List, and Best Capstone Paper and System. I’ve also completed training in virtual assistance and AI-powered workflows, giving me experience across both technical and digital operations.
+                    I’m a BSIT graduate focused on web development and web design. I enjoy turning ideas into functional, user-centered digital solutions—building clean web applications while designing intuitive interfaces with strong visual hierarchy. Throughout my studies, I gained hands-on experience building database-driven systems and working with technologies such as HTML, CSS, JavaScript, PHP, Python, and MySQL. My work was recognized through awards including Dean’s List, and Best Capstone Paper and System.
                   </p>
                   <p>
                     Want to know more about my experience? <a href="/resume/Richard_Victor_Miculob_Resume.pdf" className="about-resume-link" target="_blank" rel="noopener noreferrer">Download my resume</a>.
@@ -897,7 +897,7 @@ export default function Portfolio() {
             </Reveal>
             <Reveal delay={300}>
               <p className="contact-secondary">
-                I'm open to opportunities where I can contribute to software testing, web development, IT operations, and digital workflows.
+                I'm open to opportunities where I can contribute to web development and web design—building functional web applications and creating user-centered interfaces.
               </p>
             </Reveal>
             <Reveal delay={400}>

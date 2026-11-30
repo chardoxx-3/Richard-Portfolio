@@ -3,10 +3,10 @@ import { ThemeProvider } from "../components/ThemeProvider";
 
 export const metadata = {
   title: "RICHARD PORTFOLIO",
-  description: "BSIT graduate specializing in web development, QA, and practical digital solutions.",
+  description: "BSIT graduate specializing in web design, web development, and user-centered digital experiences.",
   openGraph: {
     title: "RICHARD PORTFOLIO",
-    description: "BSIT graduate specializing in web development, QA, and practical digital solutions.",
+    description: "BSIT graduate specializing in web design, web development, and user-centered digital experiences.",
     url: "https://richard-portfolio.vercel.app",
     siteName: "RICHARD PORTFOLIO",
     images: [
@@ -22,7 +22,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "RICHARD PORTFOLIO",
-    description: "BSIT graduate specializing in web development, QA, and practical digital solutions.",
+    description: "BSIT graduate specializing in web design, web development, and user-centered digital experiences.",
     images: ["/images/about/profile.png"],
   },
 };

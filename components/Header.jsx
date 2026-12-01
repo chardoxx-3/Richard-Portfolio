@@ -103,8 +103,8 @@ export default function Header({ alwaysShowCoffee, alwaysShowBackToTop }) {
               <a href="/#what-i-can-do" className="nav-link" onClick={() => setMenuOpen(false)}>What I Can Do</a>
               <a href="/#about" className="nav-link" onClick={() => setMenuOpen(false)}>About</a>
               <a href="/#current-work" className="nav-link" onClick={() => setMenuOpen(false)}>Work</a>
-              <a href="/#awards" className="nav-link" onClick={() => setMenuOpen(false)}>Awards</a>
               <a href="/#trainings" className="nav-link" onClick={() => setMenuOpen(false)}>Experience</a>
+              <a href="/#awards" className="nav-link" onClick={() => setMenuOpen(false)}>Awards</a>
               <a href="/#contact" className="nav-cta" style={{ textAlign: 'center' }} onClick={() => setMenuOpen(false)}>Hire Me</a>
             </div>
           </div>
@@ -114,8 +114,8 @@ export default function Header({ alwaysShowCoffee, alwaysShowBackToTop }) {
           <a href="/#what-i-can-do" className="nav-link">What I Can Do</a>
           <a href="/#about" className="nav-link">About</a>
           <a href="/#current-work" className="nav-link">Work</a>
-          <a href="/#awards" className="nav-link">Awards</a>
           <a href="/#trainings" className="nav-link">Trainings</a>
+          <a href="/#awards" className="nav-link">Awards</a>
         </div>
         <div className="nav-right">
           <ThemeToggle className="nav-theme-toggle hidden md:inline-flex" style={{ marginRight: 8 }} />

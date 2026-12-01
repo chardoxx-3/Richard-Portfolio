@@ -854,39 +854,7 @@ export default function Portfolio() {
         </Reveal>
       </section>
 
-      {/* AWARDS */}
-      <section id="awards" className="section">
-        <Reveal>
-          <div className="section-label">Recognition</div>
-          <TypewriterTitle text="Awards and Achievements" />
-          <div className="section-desc">
-            A collection of academic and professional recognitions that reflect my dedication to excellence.
-          </div>
-        </Reveal>
-
-        <Reveal delay={100}>
-          <div className="awards-layout">
-            <img src="/images/awards/awards.png" alt="Awards" className="awards-img" />
-            <div className="awards-column">
-              <a href="/awards/Dean_Lister.pdf" className="award-item" target="_blank" rel="noopener noreferrer">
-                <div className="award-icon"><GraduationCap size={18} /></div>
-                <div className="award-title">Dean's Lister</div>
-                <ExternalLink size={12} style={{ marginLeft: 'auto', flexShrink: 0 }} />
-              </a>
-              <a href="/awards/Best_Capstone_Paper.pdf" className="award-item" target="_blank" rel="noopener noreferrer">
-                <div className="award-icon"><Trophy size={18} /></div>
-                <div className="award-title">Best Capstone Paper</div>
-                <ExternalLink size={12} style={{ marginLeft: 'auto', flexShrink: 0 }} />
-              </a>
-              <a href="/awards/Best_Capstone_System.pdf" className="award-item" target="_blank" rel="noopener noreferrer">
-                <div className="award-icon"><Trophy size={18} /></div>
-                <div className="award-title">Best Capstone System</div>
-                <ExternalLink size={12} style={{ marginLeft: 'auto', flexShrink: 0 }} />
-              </a>
-            </div>
-          </div>
-        </Reveal>
-      </section>
+      {/* TRAININGS */}
       <section id="trainings" className="section">
         <Reveal>
           <div className="section-label">Growth & Experience</div>
@@ -924,6 +892,40 @@ export default function Portfolio() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* AWARDS */}
+      <section id="awards" className="section">
+        <Reveal>
+          <div className="section-label">Recognition</div>
+          <TypewriterTitle text="Awards and Achievements" />
+          <div className="section-desc">
+            A collection of academic and professional recognitions that reflect my dedication to excellence.
+          </div>
+        </Reveal>
+
+        <Reveal delay={100}>
+          <div className="awards-layout">
+            <img src="/images/awards/awards.png" alt="Awards" className="awards-img" />
+            <div className="awards-column">
+              <a href="/awards/Dean_Lister.pdf" className="award-item" target="_blank" rel="noopener noreferrer">
+                <div className="award-icon"><GraduationCap size={18} /></div>
+                <div className="award-title">Dean's Lister</div>
+                <ExternalLink size={12} style={{ marginLeft: 'auto', flexShrink: 0 }} />
+              </a>
+              <a href="/awards/Best_Capstone_Paper.pdf" className="award-item" target="_blank" rel="noopener noreferrer">
+                <div className="award-icon"><Trophy size={18} /></div>
+                <div className="award-title">Best Capstone Paper</div>
+                <ExternalLink size={12} style={{ marginLeft: 'auto', flexShrink: 0 }} />
+              </a>
+              <a href="/awards/Best_Capstone_System.pdf" className="award-item" target="_blank" rel="noopener noreferrer">
+                <div className="award-icon"><Trophy size={18} /></div>
+                <div className="award-title">Best Capstone System</div>
+                <ExternalLink size={12} style={{ marginLeft: 'auto', flexShrink: 0 }} />
+              </a>
+            </div>
+          </div>
+        </Reveal>
       </section>
 
       {/* CONTACT */}

@@ -109,23 +109,6 @@ const CURRENTLY = [
 
 const EXPERIENCE = [
   {
-    title: "On-the-job Training",
-    org: "Department of Information and Communications Technology",
-    date: "January to May 2026",
-    desc: "Completed 600 hours of OJT at DICT, gaining experience in technical support, field operations, event coordination, and system development. Assisted with Free Wi-Fi for All deployments, data cabinet assembly, internet speed testing, and launching event preparation. Helped develop DocuTrack and ResQR, including beneficiary data gathering, simulation, and project presentation.",
-    certificates: [
-      { name: "Certificate of Completion", link: "/certificates/On-the-job_Training.pdf" },
-      { name: "Certificate of Recognition", link: "/certificates/Digital_Innovation_Award.pdf" },
-    ],
-    images: [
-      "/images/experience/ojt/1.jpg",
-      "/images/experience/ojt/2.jpg",
-      "/images/experience/ojt/3.jpg",
-      "/images/experience/ojt/4.jpg",
-      "/images/experience/ojt/5.jpeg",
-    ],
-  },
-  {
     title: "General Virtual Assistance 2.0",
     subtitle: "A Paradigm Shift in AI-Powered Interaction",
     org: "Department of Information and Communications Technology",
@@ -832,6 +815,21 @@ export default function Portfolio() {
                 <li>Coordinate dealer orders and respond to product inquiries and concerns, supporting smooth daily sales operations.</li>
                 <li>Identify and reach out to potential smartphone dealers to support dealer network expansion.</li>
                 <li>Manage after-sales coordination between dealers and the service center, handling defective unit documentation, packaging, service endorsements, and repair status follow-ups.</li>
+              </ul>
+            </div>
+            <div className="work-item">
+              <div className="work-item-header">
+                <div className="work-item-company">Department of Information and Communications Technology</div>
+                <div className="work-item-meta">
+                  <span>On-the-job Training &middot; Baloy, CDOC</span>
+                  <span>January to May 2026</span>
+                </div>
+              </div>
+              <div className="work-item-title">On-the-job Training</div>
+              <ul className="work-item-bullets">
+                <li>Completed 600 hours of OJT at DICT, gaining experience in technical support, field operations, event coordination, and system development.</li>
+                <li>Assisted with Free Wi-Fi for All deployments, data cabinet assembly, internet speed testing, and launching event preparation.</li>
+                <li>Helped develop DocuTrack and ResQR, including beneficiary data gathering, simulation, and project presentation.</li>
               </ul>
             </div>
           </div>

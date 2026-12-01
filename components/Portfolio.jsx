@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState, useRef } from "react";
-import { Github, Mail, ExternalLink, X, Code2, FlaskConical, Rocket, Trophy, GraduationCap, Linkedin, Minus } from "lucide-react";
+import { Github, Mail, ExternalLink, X, Code2, FlaskConical, Rocket, Trophy, GraduationCap, Linkedin, Minus, Briefcase } from "lucide-react";
 import Link from "next/link";
 import { PROJECTS } from "../data/projects";
 import Header from "./Header";
@@ -801,6 +801,38 @@ export default function Portfolio() {
                 })}
                 </div>
               </div>
+            </div>
+          </div>
+        </Reveal>
+      </section>
+
+      {/* CURRENT WORK */}
+      <section id="current-work" className="section">
+        <Reveal>
+          <div className="section-label">Current Work</div>
+          <TypewriterTitle text="Sales &amp; Aftersales Support Staff" />
+          <div className="section-desc">
+            Carpentersville Wood Shop, Inc. &mdash; Android Smartphone Department, Baloy, CDOC. October 2026 &mdash; Present.
+          </div>
+        </Reveal>
+
+        <Reveal delay={100}>
+          <div className="current-work-list">
+            <div className="work-item">
+              <div className="work-item-header">
+                <div className="work-item-company">Carpentersville Wood Shop, Inc.</div>
+                <div className="work-item-meta">
+                  <span>Android Smartphone Department &middot; Baloy, CDOC</span>
+                  <span>October 2026 &mdash; Present</span>
+                </div>
+              </div>
+              <div className="work-item-title">Sales &amp; Aftersales Support Staff</div>
+              <ul className="work-item-bullets">
+                <li>Prepare and distribute updated Dealer Price (DP) and Suggested Retail Price (SRP) lists to keep dealers informed of current smartphone pricing.</li>
+                <li>Coordinate dealer orders and respond to product inquiries and concerns, supporting smooth daily sales operations.</li>
+                <li>Identify and reach out to potential smartphone dealers to support dealer network expansion.</li>
+                <li>Manage after-sales coordination between dealers and the service center, handling defective unit documentation, packaging, service endorsements, and repair status follow-ups.</li>
+              </ul>
             </div>
           </div>
         </Reveal>

@@ -99,9 +99,10 @@ export default function Header({ alwaysShowCoffee, alwaysShowBackToTop }) {
         {menuOpen && (
           <div className="nav-mobile-menu">
             <div className="nav-mobile-menu-inner">
+              <a href="/#work" className="nav-link" onClick={() => setMenuOpen(false)}>Project</a>
               <a href="/#what-i-can-do" className="nav-link" onClick={() => setMenuOpen(false)}>What I Can Do</a>
               <a href="/#about" className="nav-link" onClick={() => setMenuOpen(false)}>About</a>
-              <a href="/#current-work" className="nav-link" onClick={() => setMenuOpen(false)}>Project</a>
+              <a href="/#current-work" className="nav-link" onClick={() => setMenuOpen(false)}>Work</a>
               <a href="/#awards" className="nav-link" onClick={() => setMenuOpen(false)}>Awards</a>
               <a href="/#trainings" className="nav-link" onClick={() => setMenuOpen(false)}>Experience</a>
               <a href="/#contact" className="nav-cta" style={{ textAlign: 'center' }} onClick={() => setMenuOpen(false)}>Hire Me</a>
@@ -109,9 +110,10 @@ export default function Header({ alwaysShowCoffee, alwaysShowBackToTop }) {
           </div>
         )}
         <div className="nav-center hidden md:flex">
+          <a href="/#work" className="nav-link">Project</a>
           <a href="/#what-i-can-do" className="nav-link">What I Can Do</a>
           <a href="/#about" className="nav-link">About</a>
-          <a href="/#current-work" className="nav-link">Project</a>
+          <a href="/#current-work" className="nav-link">Work</a>
           <a href="/#awards" className="nav-link">Awards</a>
           <a href="/#trainings" className="nav-link">Trainings</a>
         </div>

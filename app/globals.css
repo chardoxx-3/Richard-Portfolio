@@ -713,55 +713,28 @@ body::before {
 
 /* Professional Experience Timeline */
 .timeline {
-  position: relative;
-  max-width: 760px;
-  margin: 0 auto 48px;
-  padding-left: 170px;
-}
-
-.timeline::before {
-  content: "";
-  position: absolute;
-  left: 80px;
-  top: 0;
-  bottom: 0;
-  width: 1px;
-  background: var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 1000px;
+  margin: 40px auto 0;
 }
 
 .timeline-item {
-  position: relative;
-  margin-bottom: 48px;
-}
-
-.timeline-item:last-child {
-  margin-bottom: 0;
-}
-
-.timeline-marker {
-  position: absolute;
-  left: 76px;
-  top: 4px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--text);
-  border: 2px solid var(--surface);
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 32px;
+  align-items: start;
 }
 
 .timeline-date {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 70px;
-  text-align: right;
   font-family: 'JetBrains Mono', monospace;
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.05em;
   color: var(--muted);
   text-transform: uppercase;
-  padding-right: 8px;
+  white-space: nowrap;
 }
 
 .timeline-card {
@@ -769,19 +742,21 @@ body::before {
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 24px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
 }
 
 .timeline-card:hover {
+  border-color: var(--text);
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.1);
+  opacity: 0.9;
 }
 
 .timeline-card-header {
   display: flex;
-  justify-content: space-between;
   align-items: flex-start;
-  gap: 12px;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
   margin-bottom: 8px;
 }
 
@@ -804,6 +779,7 @@ body::before {
   border: 1px solid var(--line);
   color: var(--muted);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .timeline-badge--current {
@@ -823,7 +799,7 @@ body::before {
   font-size: 15px;
   font-weight: 600;
   color: var(--text);
-  margin-bottom: 8px;
+  margin-bottom: 12px;
   letter-spacing: -0.01em;
 }
 
@@ -833,6 +809,14 @@ body::before {
   color: var(--muted);
   margin-bottom: 16px;
   letter-spacing: 0.03em;
+}
+
+.timeline-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
 }
 
 .timeline-responsibilities {
@@ -887,30 +871,16 @@ body::before {
 }
 
 @media (max-width: 768px) {
-  .timeline {
-    padding-left: 0;
-  }
-
-  .timeline::before {
-    left: 14px;
-    top: 8px;
-    bottom: 8px;
-  }
-
-  .timeline-marker {
-    left: 10px;
-    top: 8px;
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .timeline-date {
-    position: relative;
-    left: auto;
-    top: auto;
-    width: auto;
+    order: 2;
     text-align: left;
-    padding-right: 0;
     margin-bottom: 8px;
-    text-transform: none;
+    white-space: normal;
   }
 
   .timeline-card {

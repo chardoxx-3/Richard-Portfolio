@@ -792,18 +792,15 @@ export default function Portfolio() {
       {/* PROFESSIONAL EXPERIENCE */}
       <section id="current-work" className="section">
         <Reveal>
-          <div className="work-header">
-            <div className="section-label">PROFESSIONAL EXPERIENCE</div>
-            <TypewriterTitle text="Where I've Worked" />
-            <div className="section-desc">My professional experience, responsibilities, and contributions.</div>
-          </div>
+          <div className="section-label">PROFESSIONAL EXPERIENCE</div>
+          <TypewriterTitle text="Where I've Worked" />
+          <div className="section-desc">My professional experience, responsibilities, and contributions.</div>
         </Reveal>
 
         <Reveal delay={100}>
           <div className="timeline">
             <div className="timeline-item">
               <div className="timeline-date">October 2026 &mdash; Present</div>
-              <div className="timeline-marker" />
               <div className="timeline-card">
                 <div className="timeline-card-header">
                   <div className="timeline-company">Carpentersville Wood Shop, Inc.</div>
@@ -829,7 +826,6 @@ export default function Portfolio() {
 
             <div className="timeline-item">
               <div className="timeline-date">January 2026 &mdash; May 2026</div>
-              <div className="timeline-marker" />
               <div className="timeline-card">
                 <div className="timeline-card-header">
                   <div className="timeline-company">Department of Information and Communications Technology (DICT)</div>

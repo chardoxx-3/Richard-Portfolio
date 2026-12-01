@@ -723,7 +723,7 @@ body::before {
 .timeline-item {
   display: grid;
   grid-template-columns: 150px 1fr;
-  gap: 32px;
+  gap: 48px;
   align-items: start;
 }
 

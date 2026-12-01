@@ -481,31 +481,83 @@ export default function Portfolio() {
       <section id="work" className="section">
         <Reveal>
           <div className="work-header">
-            <div className="section-label">Selected Work</div>
-            <TypewriterTitle text="Projects" />
-            <div className="section-desc">A collection of web applications and digital systems I've built.</div>
+            <div>
+              <div className="section-label">Selected Work</div>
+              <TypewriterTitle text="Work Gallery" />
+              <div className="section-desc">A collection of systems, digital projects, and technical work I've built.</div>
+            </div>
+            <Link href="/work" className="work-album-btn-top">
+              View More Projects <ExternalLink size={14} />
+            </Link>
           </div>
         </Reveal>
 
         <Reveal delay={100}>
-          <div className="work-grid">
-            {PROJECTS.map((project) => (
-              <a
-                key={project.num}
-                href={project.link}
-                target={project.link !== "#" ? "_blank" : undefined}
-                rel="noopener noreferrer"
-                className="work-card"
-              >
-                <img src={project.image} alt={project.title} className="work-card-img" draggable={false} />
-                <div className="work-card-body">
-                  <div className="work-card-category">{project.category}</div>
-                  <h3 className="work-card-title">{project.title}</h3>
-                  <p className="work-card-desc">{project.desc}</p>
-                  <span className="work-card-link">View Project →</span>
-                </div>
-              </a>
-            ))}
+          <div className="work-album">
+            <div className="work-album-inner">
+              {PROJECTS.map((project, index) => {
+                const total = PROJECTS.length;
+
+                let diff = (index - activeIndex + total) % total;
+                if (diff > total / 2) diff -= total;
+
+                const isCenter = diff === 0;
+                const distance = Math.abs(diff);
+                const dir = isCenter ? 0 : diff / distance;
+
+                const style = isCenter
+                  ? {
+                      transform: "translate(-50%, -50%) scale(1)",
+                      zIndex: 5,
+                      opacity: 1,
+                    }
+                  : {
+                      transform: `translate(calc(-50% + ${
+                        dir * (200 + (distance - 1) * 130)
+                      }px), -50%) scale(${Math.max(0.55, 1 - distance * 0.28)})`,
+                      zIndex: 5 - distance,
+                      opacity: distance <= 2 ? Math.max(0, 0.85 - (distance - 1) * 0.55) : 0,
+                      pointerEvents: distance <= 2 ? "auto" : "none",
+                    };
+
+                return (
+                  <div
+                    key={project.num}
+                    className={`work-album-item${isCenter ? " work-album-item-center" : ""}`}
+                    style={style}
+                    onClick={() => !isCenter && goTo(index)}
+                  >
+                    <img src={project.image} alt={project.title} className="work-album-img" draggable={false} />
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </Reveal>
+
+        <Reveal delay={150}>
+          <div className="work-mobile-stack-wrap">
+            <WorkAlbumStack
+              projects={PROJECTS}
+              activeIndex={activeIndex}
+              onAdvance={() => goTo(activeIndex + 1)}
+            />
+          </div>
+        </Reveal>
+
+        <Reveal delay={200}>
+          <div className="work-info" key={activeProject.num}>
+            <h3 className="work-info-title">{activeProject.title}</h3>
+            <p className="work-info-desc">{activeProject.desc}</p>
+
+            <a
+              href={activeProject.link}
+              className="work-info-link"
+              target={activeProject.link !== "#" ? "_blank" : undefined}
+              rel="noopener noreferrer"
+            >
+              {activeProject.linkText}
+            </a>
           </div>
         </Reveal>
       </section>
@@ -765,13 +817,23 @@ export default function Portfolio() {
         </Reveal>
 
         <Reveal delay={100}>
-          <div className="current-work-card">
-            <ul className="work-item-bullets">
-              <li>Prepare and distribute updated Dealer Price (DP) and Suggested Retail Price (SRP) lists to keep dealers informed of current smartphone pricing.</li>
-              <li>Coordinate dealer orders and respond to product inquiries and concerns, supporting smooth daily sales operations.</li>
-              <li>Identify and reach out to potential smartphone dealers to support dealer network expansion.</li>
-              <li>Manage after-sales coordination between dealers and the service center, handling defective unit documentation, packaging, service endorsements, and repair status follow-ups.</li>
-            </ul>
+          <div className="current-work-list">
+            <div className="work-item">
+              <div className="work-item-header">
+                <div className="work-item-company">Carpentersville Wood Shop, Inc.</div>
+                <div className="work-item-meta">
+                  <span>Android Smartphone Department &middot; Baloy, CDOC</span>
+                  <span>October 2026 &mdash; Present</span>
+                </div>
+              </div>
+              <div className="work-item-title">Sales &amp; Aftersales Support Staff</div>
+              <ul className="work-item-bullets">
+                <li>Prepare and distribute updated Dealer Price (DP) and Suggested Retail Price (SRP) lists to keep dealers informed of current smartphone pricing.</li>
+                <li>Coordinate dealer orders and respond to product inquiries and concerns, supporting smooth daily sales operations.</li>
+                <li>Identify and reach out to potential smartphone dealers to support dealer network expansion.</li>
+                <li>Manage after-sales coordination between dealers and the service center, handling defective unit documentation, packaging, service endorsements, and repair status follow-ups.</li>
+              </ul>
+            </div>
           </div>
         </Reveal>
       </section>

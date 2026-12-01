@@ -789,48 +789,70 @@ export default function Portfolio() {
         </Reveal>
       </section>
 
-      {/* CURRENT WORK */}
+      {/* PROFESSIONAL EXPERIENCE */}
       <section id="current-work" className="section">
         <Reveal>
-          <div className="section-label">Current Work</div>
-          <TypewriterTitle text="Sales &amp; Aftersales Support Staff" />
-          <div className="section-desc">
-            Carpentersville Wood Shop, Inc. &mdash; Android Smartphone Department, Baloy, CDOC. October 2026 &mdash; Present.
+          <div className="work-header">
+            <div className="section-label">PROFESSIONAL EXPERIENCE</div>
+            <TypewriterTitle text="Where I've Worked" />
+            <div className="section-desc">My professional experience, responsibilities, and contributions.</div>
           </div>
         </Reveal>
 
         <Reveal delay={100}>
-          <div className="current-work-list">
-            <div className="work-item">
-              <div className="work-item-header">
-                <div className="work-item-company">Carpentersville Wood Shop, Inc.</div>
-                <div className="work-item-meta">
-                  <span>Android Smartphone Department &middot; Baloy, CDOC</span>
-                  <span>October 2026 &mdash; Present</span>
+          <div className="timeline">
+            <div className="timeline-item">
+              <div className="timeline-date">October 2026 &mdash; Present</div>
+              <div className="timeline-marker" />
+              <div className="timeline-card">
+                <div className="timeline-card-header">
+                  <div className="timeline-company">Carpentersville Wood Shop, Inc.</div>
+                  <span className="timeline-badge timeline-badge--current">Current</span>
+                </div>
+                <div className="timeline-dept">Android Smartphone Department</div>
+                <div className="timeline-position">Sales &amp; Aftersales Support Staff</div>
+                <div className="timeline-location">Baloy, Cagayan de Oro City</div>
+                <ul className="timeline-responsibilities">
+                  <li>Prepare and distribute updated Dealer Price (DP) and Suggested Retail Price (SRP) lists to keep dealers informed of current smartphone pricing.</li>
+                  <li>Coordinate dealer orders and respond to product inquiries and concerns, supporting smooth daily sales operations.</li>
+                  <li>Identify and reach out to potential smartphone dealers to support dealer network expansion.</li>
+                  <li>Manage after-sales coordination between dealers and the service center, handling defective unit documentation, packaging, service endorsements, and repair status follow-ups.</li>
+                </ul>
+                <div className="timeline-skills">
+                  <span className="timeline-skill">Sales Operations</span>
+                  <span className="timeline-skill">Dealer Relations</span>
+                  <span className="timeline-skill">Order Coordination</span>
+                  <span className="timeline-skill">After-sales Support</span>
                 </div>
               </div>
-              <div className="work-item-title">Sales &amp; Aftersales Support Staff</div>
-              <ul className="work-item-bullets">
-                <li>Prepare and distribute updated Dealer Price (DP) and Suggested Retail Price (SRP) lists to keep dealers informed of current smartphone pricing.</li>
-                <li>Coordinate dealer orders and respond to product inquiries and concerns, supporting smooth daily sales operations.</li>
-                <li>Identify and reach out to potential smartphone dealers to support dealer network expansion.</li>
-                <li>Manage after-sales coordination between dealers and the service center, handling defective unit documentation, packaging, service endorsements, and repair status follow-ups.</li>
-              </ul>
             </div>
-            <div className="work-item">
-              <div className="work-item-header">
-                <div className="work-item-company">Department of Information and Communications Technology</div>
-                <div className="work-item-meta">
-                  <span>On-the-job Training &middot; Baloy, CDOC</span>
-                  <span>January to May 2026</span>
+
+            <div className="timeline-item">
+              <div className="timeline-date">January 2026 &mdash; May 2026</div>
+              <div className="timeline-marker" />
+              <div className="timeline-card">
+                <div className="timeline-card-header">
+                  <div className="timeline-company">Department of Information and Communications Technology (DICT)</div>
+                  <span className="timeline-badge timeline-badge--completed">Completed</span>
+                </div>
+                <div className="timeline-dept">Technical Team</div>
+                <div className="timeline-position">On-the-Job Trainee</div>
+                <div className="timeline-location">Pandan, Camiguin</div>
+                <div className="timeline-meta">
+                  <span className="timeline-duration">600-hour OJT</span>
+                </div>
+                <ul className="timeline-responsibilities">
+                  <li>Assisted the DICT technical team in assembling data cabinets, supporting onsite Wi-Fi deployment, and conducting internet speed checks across Free Wi-Fi for All sites.</li>
+                  <li>Supported the preparation and execution of the Free Wi-Fi for All launching event through graphic editing, venue arrangements, and guest assistance.</li>
+                  <li>Developed DocuTrack for document tracking and ResQR for disaster relief distribution, including beneficiary data gathering, simulations, and project presentations.</li>
+                </ul>
+                <div className="timeline-skills">
+                  <span className="timeline-skill">Web Development</span>
+                  <span className="timeline-skill">Technical Support</span>
+                  <span className="timeline-skill">System Development</span>
+                  <span className="timeline-skill">Field Operations</span>
                 </div>
               </div>
-              <div className="work-item-title">On-the-job Training</div>
-              <ul className="work-item-bullets">
-                <li>Completed 600 hours of OJT at DICT, gaining experience in technical support, field operations, event coordination, and system development.</li>
-                <li>Assisted with Free Wi-Fi for All deployments, data cabinet assembly, internet speed testing, and launching event preparation.</li>
-                <li>Helped develop DocuTrack and ResQR, including beneficiary data gathering, simulation, and project presentation.</li>
-              </ul>
             </div>
           </div>
         </Reveal>
